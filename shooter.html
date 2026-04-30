@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shooter Game</title>
+  
+  <style>
+    #gameCanvas {
+      border: 1px solid black;
+      background: url('shooter.jpg') no-repeat center center;
+      background-size: cover;
+      display: block;
+      margin: 0 auto;
+      max-width: 100%; 
+      height: auto;
+    }
+    @media screen and (min-width: 1024px) and (hover: hover) {
+      #gameCanvas {
+        cursor: cursor;
+        width: 800px;
+        height: 600px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <canvas id="gameCanvas" width="800" height="600"></canvas>
+  <script src="shooter.js"></script>
+</body>
+</html>
